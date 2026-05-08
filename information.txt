@@ -1,0 +1,176 @@
+APP ARCHITECTURE & STRUCTURE
+Use clean architecture with clear separation of concerns:
+
+lib/
+├─ core/ (global config, theme, assets, helpers)
+├─ data/ (API services, models, local storage)
+├─ presentation/ (screens, widgets, layouts)
+├─ main.dart
+
+Rules:
+
+No business logic inside UI widgets
+
+Reusable widgets only
+
+No duplicated UI code
+
+Scalable and maintainable structure
+
+GLOBAL SETTINGS
+
+Centralized global theme
+
+Centralized colors
+
+Centralized images and assets
+
+Easy future dark mode support
+
+No hardcoded colors or asset paths in widgets
+
+API INTEGRATION
+Base API endpoint:
+https://anajakhd.com/api/
+
+Rules:
+
+All API calls must be placed in service classes
+
+API logic must not exist inside UI code
+
+Easy to extend with more endpoints
+
+Clean error handling
+
+WIDGETS & LAYOUT SYSTEM
+
+Create a reusable AppScaffold or MainLayout
+
+Common UI elements (buttons, inputs, loaders) must be reusable
+
+Layout should allow adding new pages easily without refactoring
+
+AUTHENTICATION & APP FLOW
+
+On first install, show Welcome page
+
+If user is already logged in, skip Welcome and navigate directly to Home
+
+Save login state locally on device
+
+Auto-restore session on app restart
+
+LOCAL STORAGE
+
+Store user login status and token locally
+
+Use a clean abstraction for local storage
+
+UI must not directly access storage
+
+NAVIGATION RULES
+
+Use a clean routing solution
+
+Prevent access to protected pages when user is not logged in
+
+Easy to add new routes later
+
+REQUIRED PAGES
+Create the following screens, each in its own folder:
+
+Welcome
+
+Home
+
+Movies
+
+Search
+
+Your Movies
+
+Account
+
+Login
+
+Signup
+
+Movie Details
+
+Privacy Policy
+
+Rules:
+
+Clean and readable layout
+
+Shared widgets and layouts
+
+No duplicated UI logic
+
+CODE QUALITY RULES
+
+Meaningful class and file names
+
+No massive files
+
+Clear comments where architecture decisions matter
+
+Follow Flutter best practices
+
+Easy to scale and maintain
+
+OUTPUT REQUIREMENTS
+Provide:
+
+Folder structure
+
+Core files (theme, config, services)
+
+Navigation setup
+
+Authentication flow logic
+
+Example API service
+
+Example screen implementation
+
+Code must be ready to run.
+Avoid unnecessary over-engineering.
+
+OPTIONAL PREFERENCES
+
+Prefer Riverpod for state management
+
+Prefer go_router for navigation
+
+Use SharedPreferences for local storage
+
+
+
+
+
+flutter emulators --launch Pixel_8_Pro_API_35
+flutter run -d emulator-5554
+
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Sydore\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 25:A6:C6:AF:56:42:4B:0D:A9:B0:EF:E0:47:9E:2C:CD
+SHA1: 26:FE:97:87:55:F1:11:BF:5B:8D:D3:7B:03:82:F0:11:E4:BB:33:5F
+SHA-256: DA:F4:4E:C6:6E:F3:58:10:96:B1:E2:A8:AC:05:7E:73:A4:D3:8F:62:DC:E8:EB:7A:E1:F5:CF:5B:65:BC:5B:70
+Valid until: Tuesday, February 1, 2056
+
+Client ID: 52533278488-2si29128vq2hh59evts92gtbu0mks7pr.apps.googleusercontent.com
+
+Certificate fingerprints:
+         SHA1: 26:FE:97:87:55:F1:11:BF:5B:8D:D3:7B:03:82:F0:11:E4:BB:33:5F
+         SHA256: DA:F4:4E:C6:6E:F3:58:10:96:B1:E2:A8:AC:05:7E:73:A4:D3:8F:62:DC:E8:EB:7A:E1:F5:CF:5B:65:BC:5B:70
+Signature algorithm name: SHA256withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 1
+
+
+
+

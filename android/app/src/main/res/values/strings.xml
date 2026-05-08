@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Web OAuth client ID (same project as Android client). Used by Google Sign-In on Android for ID tokens. -->
+    <string name="default_web_client_id" translatable="false">52533278488-2si29128vq2hh59evts92gtbu0mks7pr.apps.googleusercontent.com</string>
+</resources>
